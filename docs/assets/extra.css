@@ -241,6 +241,14 @@
 .md-footer-meta {
   border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
+.inc-credit {
+  display: block;
+  margin-top: 0.2rem;
+}
+.inc-heart {
+  color: var(--inc-orange);
+  font-variant-emoji: text;
+}
 .md-social__link:hover {
   color: var(--inc-orange);
 }

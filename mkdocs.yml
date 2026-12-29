@@ -2,7 +2,10 @@ site_name: iNCRYPTO Docs
 site_url: https://docs.incrypto.me/
 site_description: Developer and partner documentation for the iNCRYPTO digital asset platform.
 site_author: iNCRYPTO
-copyright: "&copy; 2026 iNCRYPTO. All rights reserved."
+copyright: >-
+  &copy; 2026 iNCRYPTO. All rights reserved.
+  <span class="inc-credit">Created with <span class="inc-heart">♥</span> by
+  <a href="https://albertgreen.life" target="_blank" rel="noopener">Albert Green</a></span>
 
 repo_url: https://github.com/incryptohq/docs
 repo_name: incryptohq/docs
@@ -10,6 +13,7 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   logo: assets/logo-wordmark.png
   favicon: assets/mark.svg

@@ -1,5 +1,4 @@
 ---
-title: iNCRYPTO Docs
 hide:
   - navigation
   - toc
