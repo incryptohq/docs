@@ -6,6 +6,7 @@ copyright: >-
   &copy; 2026 iNCRYPTO. All rights reserved.
   <span class="inc-credit">Created with <span class="inc-heart">♥</span> by
   <a href="https://albertgreen.life" target="_blank" rel="noopener">Albert Green</a></span>
+  <button type="button" class="inc-stats" data-stats-settings>Visit statistics</button>
 
 repo_url: https://github.com/incryptohq/docs
 repo_name: incryptohq/docs
@@ -49,6 +50,11 @@ theme:
 
 extra_css:
   - assets/extra.css
+
+# First-party visit counter and its notice (incrypto.me/privacy, 5.2).
+extra_javascript:
+  - path: assets/insights.js
+    defer: true
 
 extra:
   generator: false
